@@ -696,19 +696,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\brian\\.nuget\\packages\\": {}
+    "/home/codespace/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
+      "projectUniqueName": "/workspaces/AccelerateDevGHCopilot2/src/Library.Console/Library.Console.csproj",
       "projectName": "Library.Console",
-      "projectPath": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.Console\\Library.Console.csproj",
-      "packagesPath": "C:\\Users\\brian\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.Console\\obj\\",
+      "projectPath": "/workspaces/AccelerateDevGHCopilot2/src/Library.Console/Library.Console.csproj",
+      "packagesPath": "/home/codespace/.nuget/packages/",
+      "outputPath": "/workspaces/AccelerateDevGHCopilot2/src/Library.Console/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\brian\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/codespace/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -720,11 +720,11 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj": {
-              "projectPath": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj"
+            "/workspaces/AccelerateDevGHCopilot2/src/Library.ApplicationCore/Library.ApplicationCore.csproj": {
+              "projectPath": "/workspaces/AccelerateDevGHCopilot2/src/Library.ApplicationCore/Library.ApplicationCore.csproj"
             },
-            "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.Infrastructure\\Library.Infrastructure.csproj"
+            "/workspaces/AccelerateDevGHCopilot2/src/Library.Infrastructure/Library.Infrastructure.csproj": {
+              "projectPath": "/workspaces/AccelerateDevGHCopilot2/src/Library.Infrastructure/Library.Infrastructure.csproj"
             }
           }
         }
@@ -778,7 +778,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.308/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

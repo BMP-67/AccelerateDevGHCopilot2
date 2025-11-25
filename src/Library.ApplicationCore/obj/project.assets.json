@@ -8,19 +8,19 @@
     "net9.0": []
   },
   "packageFolders": {
-    "C:\\Users\\brian\\.nuget\\packages\\": {}
+    "/home/codespace/.nuget/packages/": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
+      "projectUniqueName": "/workspaces/AccelerateDevGHCopilot2/src/Library.ApplicationCore/Library.ApplicationCore.csproj",
       "projectName": "Library.ApplicationCore",
-      "projectPath": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\Library.ApplicationCore.csproj",
-      "packagesPath": "C:\\Users\\brian\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\brian\\OneDrive\\Desktop\\AccelerateDevGHCopilot\\src\\Library.ApplicationCore\\obj\\",
+      "projectPath": "/workspaces/AccelerateDevGHCopilot2/src/Library.ApplicationCore/Library.ApplicationCore.csproj",
+      "packagesPath": "/home/codespace/.nuget/packages/",
+      "outputPath": "/workspaces/AccelerateDevGHCopilot2/src/Library.ApplicationCore/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\brian\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        "/home/codespace/.nuget/NuGet/NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net9.0"
@@ -65,7 +65,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.308/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/9.0.308/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

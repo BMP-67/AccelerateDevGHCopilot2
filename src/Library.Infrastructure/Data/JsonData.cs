@@ -87,12 +87,7 @@ public class JsonData
 
     public List<Patron> GetPopulatedPatrons(IEnumerable<Patron> patrons)
     {
-        List<Patron> populated = new List<Patron>();
-        foreach (Patron patron in patrons)
-        {
-            populated.Add(GetPopulatedPatron(patron));
-        }
-        return populated;
+        return patrons.Select(patron => GetPopulatedPatron(patron)).ToList();
     }
 
     public Patron GetPopulatedPatron(Patron p)
@@ -120,35 +115,24 @@ public class JsonData
 
     public Loan GetPopulatedLoan(Loan l)
     {
-        Loan populated = new Loan
+        return new Loan
         {
             Id = l.Id,
             BookItemId = l.BookItemId,
             PatronId = l.PatronId,
             LoanDate = l.LoanDate,
             DueDate = l.DueDate,
-            ReturnDate = l.ReturnDate
+            ReturnDate = l.ReturnDate,
+            BookItem = new BookItem
+            {
+                Id = BookItems!.Single(bi => bi.Id == l.BookItemId).Id,
+                BookId = BookItems!.Single(bi => bi.Id == l.BookItemId).BookId,
+                AcquisitionDate = BookItems!.Single(bi => bi.Id == l.BookItemId).AcquisitionDate,
+                Condition = BookItems!.Single(bi => bi.Id == l.BookItemId).Condition,
+                Book = GetPopulatedBook(Books!.Single(b => b.Id == BookItems!.Single(bi => bi.Id == l.BookItemId).BookId))
+            },
+            Patron = Patrons!.Single(p => p.Id == l.PatronId)
         };
-
-        foreach (BookItem bi in BookItems!)
-        {
-            if (bi.Id == l.BookItemId)
-            {
-                populated.BookItem = GetPopulatedBookItem(bi);
-                break;
-            }
-        }
-
-        foreach (Patron p in Patrons!)
-        {
-            if (p.Id == l.PatronId)
-            {
-                populated.Patron = p;
-                break;
-            }
-        }
-
-        return populated;
     }
 
     public BookItem GetPopulatedBookItem(BookItem bi)
@@ -175,30 +159,20 @@ public class JsonData
 
     public Book GetPopulatedBook(Book b)
     {
-        Book populated = new Book
+        return new Book
         {
             Id = b.Id,
             Title = b.Title,
             AuthorId = b.AuthorId,
             Genre = b.Genre,
             ISBN = b.ISBN,
-            ImageName = b.ImageName
-        };
-
-        foreach (Author a in Authors!)
-        {
-            if (a.Id == b.AuthorId)
+            ImageName = b.ImageName,
+            Author = Authors!.Where(a => a.Id == b.AuthorId).Select(a => new Author
             {
-                populated.Author = new Author
-                {
-                    Id = a.Id,
-                    Name = a.Name
-                };
-                break;
-            }
-        }
-
-        return populated;
+                Id = a.Id,
+                Name = a.Name
+            }).First()
+        };
     }
 
     private async Task<T?> LoadJson<T>(string filePath)
